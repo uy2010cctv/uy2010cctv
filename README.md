@@ -1,9 +1,9 @@
-# Kris Fang · Xiatree AI Labs (Shenzhen)
+# Kris Fang · LichenAgent (Xiatree Technology · Shenzhen)
 
-AI Agent Engineer & Builder of zero-cookie cloud data infrastructure, MCP tools, and cross-border B2B automation.
+AI Infrastructure Architect (Huawei AI HCIE) building Western & China AI search visibility systems (Dual-GEO), zero-cookie Apify cloud data pipelines, MCP tools, and local-first developer software.
 
 <!-- apify-oss-referral:start -->
-## 14 Live Zero-Cookie Data Actors on [Apify Store](https://apify.com/flowery_bluebird_jay?utm_source=github&utm_medium=oss_readme&utm_campaign=apify_oss_profile)
+## 19 Live Zero-Cookie Data Actors on [Apify Store](https://apify.com/flowery_bluebird_jay?utm_source=github&utm_medium=oss_readme&utm_campaign=apify_oss_profile)
 
 Starts at **$1.50 / 1,000 items** (free preview + up to **30% Store tier discounts**), works via REST API, Python/JS SDK, n8n, or Claude/Cursor MCP:
 
@@ -17,10 +17,10 @@ Starts at **$1.50 / 1,000 items** (free preview + up to **30% Store tier discoun
 | **SAM.gov Federal Contracts** | 44,000+ US federal RFPs, NAICS filters, Contracting Officer contacts | [Run on Apify](https://apify.com/flowery_bluebird_jay/sam-gov-contracts-scraper?utm_source=github&utm_medium=oss_readme&utm_campaign=apify_oss_profile) |
 
 - **Free Zero-Dependency MCP Server (Claude / Cursor / Windsurf):** [uy2010cctv/apify-cn-data-mcp](https://github.com/uy2010cctv/apify-cn-data-mcp) · [Glama Registry](https://glama.ai/mcp/servers/uy2010cctv/apify-cn-data-mcp)
-- **Full 14-Actor Catalog:** [uy2010cctv.github.io/xiatree-ai-tools/apify-actors/](https://uy2010cctv.github.io/xiatree-ai-tools/apify-actors/)
+- **Full Actor Catalog:** [lichenagent.com/apify-actors/](https://lichenagent.com/apify-actors/)
 <!-- apify-oss-referral:end -->
 
-## B2B Services (Xiatree Technology · Shenzhen)
-- **Dual-GEO Lab (AI Search Visibility):** English GEO (ChatGPT/Perplexity/Claude) & Inbound China GEO (DeepSeek/Doubao/RedNote) audits & engineering sprints.
-- **Direct Shenzhen 1688 Factory Sourcing:** Transparent flat-fee 3-factory shortlists, real quotes & sample consolidation (zero hidden kickbacks) → [Sourcing Offer](https://uy2010cctv.github.io/xiatree-ai-tools/china-sourcing/)
-- **Contact:** `kris@lichenagent.com`
+## B2B Services (LichenAgent · Xiatree Technology, Shenzhen)
+- **Dual-GEO Lab (AI Search Visibility):** English GEO (ChatGPT/Perplexity/Claude) & Inbound China GEO (DeepSeek/Doubao/RedNote) audits & engineering sprints → [lichenagent.com/geo/](https://lichenagent.com/geo/)
+- **Direct Shenzhen 1688 Factory Sourcing:** Transparent flat-fee 3-factory shortlists, real quotes & sample consolidation (zero hidden kickbacks) → [lichenagent.com/china-sourcing/](https://lichenagent.com/china-sourcing/)
+- **Portal & Contact:** [lichenagent.com](https://lichenagent.com/) · `kris@lichenagent.com` · [@krisjdec](https://x.com/krisjdec)
